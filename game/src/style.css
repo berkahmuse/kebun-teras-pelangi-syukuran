@@ -1,0 +1,4 @@
+html, body { margin: 0; padding: 0; background: #2c4220; }
+body { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+canvas { display: block; max-width: 100vw; max-height: 100vh; image-rendering: auto; }
+#hint { color: #cfe8b8; font: 12px system-ui, sans-serif; padding: 6px 0 0; text-align: center; }
